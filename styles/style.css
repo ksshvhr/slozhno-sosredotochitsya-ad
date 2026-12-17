@@ -230,11 +230,21 @@
     block-size: 100%;
   }
 
-  .gallery__image--sky { grid-area: sky; }
-  .gallery__image--dessert { grid-area: dessert; }
-  .gallery__image--tape { grid-area: tape; }
-  .gallery__image--books { grid-area: books; }
-  .gallery__image--city { grid-area: city; }
+  .gallery__image--sky {
+    grid-area: sky;
+  }
+  .gallery__image--dessert {
+    grid-area: dessert;
+  }
+  .gallery__image--tape {
+    grid-area: tape;
+  }
+  .gallery__image--books {
+    grid-area: books;
+  }
+  .gallery__image--city {
+    grid-area: city;
+  }
 }
 
 @media (width >= 1024px) {
