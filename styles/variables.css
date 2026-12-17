@@ -1,4 +1,16 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --typeface: "IBM Plex Mono", monospace;
+  --gutter: 10px;
+  --section-spacing: 50px;
+  --main-padding: 40px;
+  --copy-color: #f1b2ce;
+  --canvas-color: #000028;
+  --cover: url("../images/cover-image-dark.png");
+  --headline-color: #db00ff;
+  --accent-color: #ff0070;
+  --shadow-color: #ff0070;
+  --label-color: #000028;
+  --control-color: #ff0070;
+  --control-hover: #ff007066;
+  --indicator-display: block;
+}
